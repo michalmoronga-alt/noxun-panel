@@ -1,3 +1,3 @@
-- Dátum: 2026-12-07 · oblasť: kusovník a súpisy
-- Nálezy: 0 · podozrenia: 0 (kód oblasti nezmenený od 2026-10-08; run_all 5450 passed, 0 failed)
-- Správa: hliadka/vyroba/2026-12-07_kusovnik.md
+- Dátum: 2026-12-08 · oblasť: VEPO a exporty
+- Nálezy: 0 · podozrenia: 0 (kód oblasti nezmenený od 2026-10-27; run_all 5450 passed, 0 failed)
+- Správa: hliadka/vyroba/2026-12-08_vepo_exporty.md
