@@ -1,5 +1,4 @@
-Hliadka výroby 2026-12-16 · oblasť: ceny a rozpočet
+2026-12-17 · oblasť: kovanie (Št)
 Nálezy: 0 · Podozrenia: 0
-run_all: 5450 passed, 0 failed (s LC_ALL=C.UTF-8)
-Kód oblasti nezmenený od 2026-10-11 — bez nálezov.
-Správa: hliadka/vyroba/2026-12-16_ceny_rozpocet.md
+Kód oblasti sa od 10.12. nezmenil; run_all 5450 passed, 0 failed; pásma závesov a hranice zodpovedajú STANDARD §6.2.
+Správa: hliadka/vyroba/2026-12-17_kovanie.md
