@@ -1,4 +1,4 @@
-2026-12-18 · oblasť: materiály, ABS a hrany (Pi)
+2026-12-19 · oblasť: konštrukcia (So)
 Nálezy: 0 · Podozrenia: 0
-Kód oblasti sa od 4.12. nezmenil; run_all 5450 passed, 0 failed.
-Správa: hliadka/vyroba/2026-12-18_materialy_abs.md
+Kód pluginu sa od 5.12. nezmenil; run_all 5450 passed, 0 failed.
+Správa: hliadka/vyroba/2026-12-19_konstrukcia.md
