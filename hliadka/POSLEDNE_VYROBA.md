@@ -1,4 +1,4 @@
-2026-12-25 · oblasť: materiály, ABS a hrany (Pi)
+2026-12-26 · oblasť: konštrukcia (výpočty) (So)
 Nálezy: 0 · Podozrenia: 0
-Kód pluginu sa od poslednej hliadky nezmenil; run_all 5450 passed, 0 failed.
-Správa: hliadka/vyroba/2026-12-25_materialy_abs.md
+Výpočet výšok/šírok čiel, polícové rozloženie a rady rozmerov bez chyby; run_all 5450 passed, 0 failed. construction.rb nepokryté do hĺbky.
+Správa: hliadka/vyroba/2026-12-26_konstrukcia.md
