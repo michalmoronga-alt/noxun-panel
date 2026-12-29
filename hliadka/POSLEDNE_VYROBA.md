@@ -1,4 +1,5 @@
-2026-12-28 · Po — kusovník a súpisy
-Nálezy: 0 · Podozrenia: 0
-Najdôležitejšie: bez nálezov; kód pluginu nezmenený od 11.10.; run_all 5450 passed, 0 failed (LC_ALL=C.UTF-8).
-Správa: hliadka/vyroba/2026-12-28_kusovnik.md
+Hliadka výroby 2026-12-29 · oblasť: VEPO a exporty (Ut)
+Nálezy: 0, podozrenia: 0. Testy: 5450 passed, 0 failed.
+Najdôležitejšie: bez nálezov — vepo_export.rb sedí s VEPO_KONTRAKT v1.2 (stĺpce, hrúbky, hrany, orez 20 znakov).
+Nehĺbkovo čítané: cp_export, xlsx_writer, export_prep, production_core.
+Správa: hliadka/vyroba/2026-12-29_vepo_exporty.md
